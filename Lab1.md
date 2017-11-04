@@ -1,6 +1,6 @@
 # Sudheesha Reddy
-# Class Id:26
-# 16241536 
+## Class Id:26
+## 16241536 
 # Deep Learning- Lab1
 # Introduction:
 ## The task given for this lab assignment is to implement logistic regression on any data set using TensorFlow. TensorFlow is an open source software library developed by Google, which has quickly become the most popular deep learning library. Logistic Regression is used to solve classification problems.
